@@ -95,7 +95,7 @@ fun_fact: I debug better with coffee ☕
 
 <div align="center">
 
-<a href="https://github.com/kedarnalawade/ICEM-Tech-Fest">
+<a href="https://github.com/kedarnalawade/portfolio-website/tree/main">
   <img src="https://img.shields.io/badge/ICEM--Tech--Fest-View_Repo-2575fc?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 <img src="https://img.shields.io/github/stars/kedarnalawade/ICEM-Tech-Fest?style=for-the-badge&color=6a11cb"/>
