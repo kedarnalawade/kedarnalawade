@@ -96,28 +96,25 @@ fun_fact: I debug better with coffee ☕
 
 <div align="center">
 
-<a href="https://github.com/kedarnalawade/portfolio-website/tree/main">
-  <img src="https://img.shields.io/badge/ICEM--Tech--Fest-View_Repo-2575fc?style=for-the-badge&logo=github&logoColor=white"/>
+<!-- Portfolio Website -->
+<a href="https://github.com/kedarnalawade/portfolio-website">
+  <img src="https://img.shields.io/badge/Portfolio--Website-View_Repo-2575fc?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
-<img src="https://img.shields.io/github/stars/kedarnalawade/ICEM-Tech-Fest?style=for-the-badge&color=6a11cb"/>
+<a href="https://img.shields.io/github/stars/kedarnalawade/portfolio-website">
+  <img src="https://img.shields.io/github/stars/kedarnalawade/portfolio-website?style=for-the-badge&color=6a11cb&label=STARS"/>
+</a>
 
 <br/><br/>
 
-<a href="https://github.com/kedarnalawade/bugzy-invoice-snap">
-  <img src="https://img.shields.io/badge/bugzy--invoice--snap-View_Repo-2575fc?style=for-the-badge&logo=github&logoColor=white"/>
+<!-- Heart Disease Prediction -->
+<a href="https://github.com/kedarnalawade/heart-disease-project">
+  <img src="https://img.shields.io/badge/Heart--Disease--Project-View_Repo-2575fc?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
-<img src="https://img.shields.io/github/stars/kedarnalawade/bugzy-invoice-snap?style=for-the-badge&color=6a11cb"/>
-
-<br/><br/>
-
-<a href="https:/kedarnalawade/github.com//Code-Loom-Weave-the-Missing-Logic">
-  <img src="https://img.shields.io/badge/Code--Loom-View_Repo-2575fc?style=for-the-badge&logo=github&logoColor=white"/>
+<a href="https://img.shields.io/github/stars/kedarnalawade/heart-disease-project">
+  <img src="https://img.shields.io/github/stars/kedarnalawade/heart-disease-project?style=for-the-badge&color=6a11cb&label=STARS"/>
 </a>
-<img src="https://img.shields.io/github/stars/kedarnalawade/Code-Loom-Weave-the-Missing-Logic?style=for-the-badge&color=6a11cb"/>
 
 </div>
-
-<br/>
 
 ## 🐍 Contribution Snake
 
